@@ -14,7 +14,7 @@ const description =
 
 export const metadata = {
   // Change to the real domain when deployed
-  metadataBase: new URL("https://example.com"),
+  metadataBase: new URL("https://aidens-site.vercel.app"),
   title,
   description,
   openGraph: {

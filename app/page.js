@@ -293,7 +293,7 @@ export default function Home() {
                   <strong>Learner requests</strong>
                   <span>
                     Viewers already ask for two-stage furnaces and defrost
-                    wiring. Subscribers get first say on the next diagram.
+                    wiring. Those are the kind of diagrams that could come next.
                   </span>
                 </li>
               </ul>
@@ -325,19 +325,18 @@ export default function Home() {
           </Reveal>
           <Reveal className="mt">
             <div className="contact">
-              <h3>Hiring a trainee or offering mentorship?</h3>
+              <h3>Want to connect?</h3>
               <p>
-                Aiden is looking for an entry-level HVAC or electrical
-                opportunity in the Los Angeles area. Message him on Facebook or
-                Instagram and he will reply.
+                Questions about a diagram, or want to talk shop? Send Aiden a
+                message on Instagram.
               </p>
               <a
                 className="btn"
-                href="https://www.facebook.com/aidenjoaquin.wang"
+                href="https://www.instagram.com/aidenhvacstudies/"
                 target="_blank"
                 rel="noreferrer"
               >
-                Get in touch
+                Message on Instagram
               </a>
             </div>
           </Reveal>
